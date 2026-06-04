@@ -88,9 +88,9 @@ profiling = df.groupby('Cluster')[kolom_fitur].mean()
 print(profiling)
 
 kamus_cluster = {
-    0: 'Loyal Customer',
-    1: 'At Risk',
-    2: 'Champions',
+    0: 'Champions',
+    1: 'Potential',
+    2: 'Loyal Customer',
     3: 'Hibernating'
 }
 
